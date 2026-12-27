@@ -19,9 +19,9 @@ jobs:
     environment: pub.dev
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4.2.2
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Install Dart
-        uses: dart-lang/setup-dart@v1.7.0
+        uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
       - name: Install Dart dependencies
         run: dart pub get
       - name: Configure git
